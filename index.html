@@ -1,2 +1,195 @@
-<h1>PaletsCalc Support</h1>
-<p>Contacto: jorgelopez131@icloud.com</p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaletsCalc - Soporte</title>
+
+  <style>
+    :root {
+      --primary: #1f2937;
+      --secondary: #4b5563;
+      --accent: #2563eb;
+      --background: #f3f4f6;
+      --card: #ffffff;
+      --border: #e5e7eb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    main {
+      width: 100%;
+      max-width: 900px;
+      margin: -40px auto 40px;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border: 1px solid var(--border);
+    }
+
+    section + section {
+      margin-top: 35px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+
+    p {
+      color: var(--secondary);
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .contact-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      padding: 20px;
+      border-radius: 14px;
+      margin-top: 15px;
+    }
+
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      margin-left: 20px;
+      color: var(--secondary);
+      line-height: 1.8;
+    }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      padding: 25px;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .card {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>PaletsCalc</h1>
+    <p>Centro de soporte y asistencia</p>
+  </header>
+
+  <main>
+    <div class="card">
+
+      <section>
+        <h2>Soporte</h2>
+        <p>
+          Gracias por utilizar PaletsCalc.
+          Nuestro objetivo es ofrecer una herramienta rápida, fiable y sencilla
+          para la gestión de albaranes, inventario y operaciones logísticas.
+        </p>
+
+        <p>
+          Si tienes cualquier duda, sugerencia o incidencia técnica,
+          puedes ponerte en contacto con nosotros.
+        </p>
+
+        <div class="contact-box">
+          <p><strong>Email de soporte:</strong></p>
+          <a href="mailto:jorgelopez13@icloud.com">
+            soporte@paletscalc.com
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Asistencia técnica</h2>
+
+        <ul>
+          <li>Problemas al guardar albaranes</li>
+          <li>Errores de cálculo</li>
+          <li>Incidencias con clientes o inventario</li>
+          <li>Problemas de sincronización o rendimiento</li>
+          <li>Sugerencias de mejora</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Tiempo de respuesta</h2>
+
+        <p>
+          Intentamos responder todas las solicitudes de soporte
+          en un plazo de 24 a 72 horas laborables.
+        </p>
+      </section>
+
+      <section>
+        <h2>Compatibilidad</h2>
+
+        <p>
+          PaletsCalc está optimizada para dispositivos iPhone y iPad
+          compatibles con las versiones recientes de iOS.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    © 2026 PaletsCalc. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
